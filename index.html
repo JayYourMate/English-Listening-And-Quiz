@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ELPR 130 مختبر الاستماع</title>
+<meta name="claude:search" content="موقع مذاكرة تفاعلي لاختبار الاستماع النهائي في مقرر ELPR 130 (Unlock 2) يشمل تسجيلات صوتية بأسئلة اختيار من متعدد بنفس نمط الاختبار، وتدريب على سماع الأرقام، وبطاقات مفردات، وكويزات قواعد ومفردات للوحدتين 6 و7، واختباراً تجريبياً بمؤقت. يشبه منصات التدريب على اختبارات الاستماع مثل IELTS practice.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Hanken+Grotesk:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121319);--ink:light-dark(#15151c,#ecebf3);--mute:light-dark(#5d5d6b,#a3a2b3);--band:light-dark(#2b2d6e,#1d1f4d);--band-ink:#fff;--acc:#ffd23f;--line:light-dark(#e3e2ea,#2c2d3a);--card:light-dark(#f4f3f8,#1b1c25);--ok:light-dark(#127a46,#4fd18b);--bad:light-dark(#c2271d,#ff7a70);--okbg:light-dark(#e3f5ea,#123323);--badbg:light-dark(#fde6e4,#3a1715)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans Arabic","Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+.en{direction:ltr;text-align:left;font-family:"Hanken Grotesk","IBM Plex Sans Arabic",system-ui,sans-serif;unicode-bidi:isolate}
+h1,h2,h3{line-height:1.1;margin:0 0 .4em}h2{font-size:clamp(26px,4vw,36px)}h3{font-size:19px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+.btn{font:inherit;font-size:15px;min-height:44px;padding:8px 16px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.btn:hover{border-color:var(--ink)}.btn.pri{background:var(--band);color:#fff;border-color:var(--band)}.btn.acc{background:var(--acc);color:#15151c;border-color:var(--acc);font-weight:700}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+select,input{font:inherit;font-size:16px;min-height:44px;padding:6px 10px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--band);color:#fff;position:sticky;top:0;z-index:5}
+.top .wrap{display:flex;align-items:center;gap:14px;min-height:60px}
+.brand{font-weight:700;white-space:nowrap}.brand span{color:var(--acc)}
+nav.scroll{display:flex;gap:4px;flex:1;scrollbar-width:none}
+nav a{flex:none;color:#fff;text-decoration:none;padding:9px 13px;border-radius:9px;font-size:15px;opacity:.82}
+nav a:hover{opacity:1;background:rgba(255,255,255,.1)}nav a.on{opacity:1;background:var(--acc);color:#15151c;font-weight:700}
+@media(max-width:700px){.top .wrap{flex-wrap:wrap;gap:0;padding-top:8px}.brand{width:100%}}
+</style>
+<header class="top"><div class="wrap">
+<div class="brand">ELPR 130 · <span>Listening Lab</span></div>
+<nav class="scroll" id="nav">
+<a href="#home">الرئيسية</a><a href="#listen">مختبر الاستماع</a><a href="#numbers">تدريب الأرقام</a><a href="#vocab">المفردات</a><a href="#quiz">الكويزات</a><a href="#grammar">القواعد</a><a href="#mock">اختبار تجريبي</a>
+</nav></div></header>
+
+<main>
+<!-- HOME -->
+<style>
+.hero{background:var(--band);color:#fff;padding:36px 0 44px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero h1{font-size:clamp(32px,5vw,52px)}.hero p{opacity:.88;max-width:60ch}
+.stats{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0}
+.stat{background:rgba(255,255,255,.08);border-radius:14px;padding:12px 18px}.stat b{display:block;font:800 34px/1 "Hanken Grotesk";color:var(--acc)}.stat small{opacity:.85}
+.wave{width:100%;height:auto;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.wave{max-height:180px}}
+.sec{padding:40px 0}.lead{color:var(--mute);max-width:70ch;margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:14px}
+.card{background:var(--card);border-radius:14px;padding:18px}
+.card h3{display:flex;gap:8px;align-items:center}
+.ex{font-size:14px;color:var(--mute);border-inline-start:3px solid var(--acc);padding-inline-start:10px;margin:8px 0}
+.sig{font-size:13.5px}.sig code{background:var(--bg);padding:1px 6px;border-radius:5px;font-family:"Hanken Grotesk"}
+.steps{display:grid;gap:8px;counter-reset:s}
+.step{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;align-items:start;background:var(--card);border-radius:12px;padding:12px}
+.step::before{counter-increment:s;content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--band);color:#fff;display:grid;place-items:center;font:800 18px "Hanken Grotesk"}
+.prog{display:grid;gap:8px}.prow{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr) 50px;gap:10px;align-items:center;font-size:14px}
+.pbar{height:12px;background:var(--line);border-radius:6px;overflow:hidden}.pbar i{display:block;height:100%;background:var(--band)}
+:root[data-theme=dark] .pbar i{background:var(--acc)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .pbar i{background:var(--acc)}}
+</style>
+<section id="v-home" class="view">
+<div class="hero"><div class="wrap">
+<div>
+<h1>جهّز نفسك لاختبار الاستماع: 10 أسئلة، 10 درجات</h1>
+<p>تسجيل واحد (مونولوج أو حوار) عن موضوع من الوحدات 1، 2، 3، 4، 6، 7، وبعده 10 أسئلة اختيار من متعدد بثلاثة خيارات. هنا تتدرّب على نفس أنواع الأسئلة بالضبط، بصوت إنجليزي حقيقي من متصفحك.</p>
+<div class="stats"><div class="stat"><b>10</b><small>أسئلة = 10 درجات</small></div><div class="stat"><b>30</b><small>دقيقة</small></div><div class="stat"><b>3</b><small>خيارات لكل سؤال</small></div><div class="stat"><b>6</b><small>تسجيلات تدريبية</small></div></div>
+<div style="display:flex;gap:10px;flex-wrap:wrap"><a class="btn acc" href="#mock" style="text-decoration:none;display:inline-grid;place-items:center">ابدأ اختباراً تجريبياً</a><a class="btn" href="#listen" style="text-decoration:none;display:inline-grid;place-items:center;background:transparent;color:#fff;border-color:rgba(255,255,255,.4)">تدرّب تسجيلاً تسجيلاً</a></div>
+</div>
+<svg class="wave" viewBox="0 0 420 260" aria-hidden="true">
+<rect x="10" y="20" width="400" height="220" rx="26" fill="rgba(255,255,255,.07)"/>
+<g id="bars"></g>
+<circle cx="70" cy="200" r="22" fill="#ffd23f"/><path d="M63 189 L82 200 L63 211Z" fill="#15151c"/>
+<rect x="108" y="196" width="270" height="8" rx="4" fill="rgba(255,255,255,.2)"/><rect x="108" y="196" width="120" height="8" rx="4" fill="#ffd23f"/>
+<text x="378" y="182" fill="#fff" font-family="Hanken Grotesk" font-size="14" text-anchor="end" opacity=".8">13 or 30?</text>
+</svg>
+</div></div>
+
+<div class="sec"><div class="wrap">
+<h2>أنواع الأسئلة التسعة وكيف تصطادها</h2>
+<p class="lead">هذه الأنواع من ورقة Exam Overview حرفياً. اقرأ الأسئلة قبل التشغيل، وحدّد نوع كل سؤال، واعرف أي كلمة تنتظر سماعها.</p>
+<div class="grid" id="types"></div>
+</div></div>
+
+<div class="sec" style="padding-top:0"><div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px">
+<div><h2>خطة المذاكرة المقترحة</h2>
+<div class="steps">
+<div class="step"><div><b>المفردات (20 دقيقة)</b><br>راجع بطاقات الوحدتين 6 و7، وركّز على أزواج ‎-ed / -ing‎ لأنها تأتي في سؤال مشاعر المتحدث.</div></div>
+<div class="step"><div><b>الأرقام (15 دقيقة)</b><br>تدرّب على 13/30 و15/50 والنسب المئوية والأسعار والسنوات. نصف الدرجات تقريباً أسئلة أرقام.</div></div>
+<div class="step"><div><b>مختبر الاستماع (40 دقيقة)</b><br>حلّ التسجيلات الستة بسرعة 0.9 ثم 1.0، واقرأ "الدليل" بعد التصحيح لتعرف أين فاتتك المعلومة.</div></div>
+<div class="step"><div><b>الكويز (20 دقيقة)</b><br>قواعد ومفردات الوحدتين، من ملفات الأستاذ نفسها.</div></div>
+<div class="step"><div><b>اختبار تجريبي (30 دقيقة)</b><br>تشغيلان فقط ومؤقت 30 دقيقة، مثل الاختبار الحقيقي. هدفك 9 من 10 أو أكثر.</div></div>
+</div></div>
+<div><h2>تقدّمك</h2><p class="lead">يُحفظ في هذا المتصفح فقط.</p><div class="prog" id="prog"></div>
+<button class="btn" id="resetAll" style="margin-top:14px">مسح التقدّم</button></div>
+</div></div>
+</section>
+
+<!-- LISTEN -->
+<style>
+.picker{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:10px;margin-bottom:22px}
+.pick{font:inherit;text-align:start;background:var(--card);color:var(--ink);border:2px solid transparent;border-radius:14px;padding:14px;cursor:pointer;min-height:44px}
+.pick.on{border-color:var(--band)}:root[data-theme=dark] .pick.on{border-color:var(--acc)}
+.pick b{display:block}.pick small{color:var(--mute)}.pick .sc{float:inline-end;font:800 15px "Hanken Grotesk";color:var(--ok)}
+.player{background:var(--band);color:#fff;border-radius:16px;padding:18px;position:sticky;top:64px;z-index:3}
+.ph{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.ph small{display:block;opacity:.8}
+.clock{font:800 30px "Hanken Grotesk";color:var(--acc)}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.ctrl .btn{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.25)}.ctrl .btn.pri{background:var(--acc);color:#15151c;border-color:var(--acc);font-weight:700}
+.ctrl select{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.25)}.ctrl select option{color:#000}
+.plays{font-size:14px;opacity:.9}
+.bar{height:8px;background:rgba(255,255,255,.2);border-radius:4px;margin-top:12px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .3s}
+.qs{list-style:none;padding:0;margin:18px 0;display:grid;gap:12px;counter-reset:q}
+.q{background:var(--card);border-radius:14px;padding:16px;counter-increment:q}
+.q p{margin:6px 0 10px;font-weight:600;font-size:17px}.q p::before{content:counter(q) ". "}
+.chip{display:inline-block;font-size:12.5px;background:var(--bg);border-radius:20px;padding:2px 10px;color:var(--mute)}
+.opts{display:grid;gap:6px}
+.opt{font:inherit;font-size:16px;min-height:44px;text-align:left;padding:8px 12px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+.opt.sel{border-color:var(--band);box-shadow:inset 0 0 0 1.5px var(--band)}:root[data-theme=dark] .opt.sel{border-color:var(--acc);box-shadow:inset 0 0 0 1.5px var(--acc)}
+.opt.right{background:var(--okbg);border-color:var(--ok)}.opt.wrong{background:var(--badbg);border-color:var(--bad)}
+.fb{font-size:14.5px;margin-top:8px}.fb .ev{display:block;background:var(--bg);border-radius:8px;padding:8px 10px;margin-top:6px}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.result{margin:16px 0;font-size:18px}.result b{font:800 40px "Hanken Grotesk";color:var(--ok)}
+.script{background:var(--card);border-radius:14px;padding:16px 20px;margin-top:14px}.script p{margin:6px 0}
+.warn{background:var(--badbg);border-radius:12px;padding:12px 14px;margin-bottom:14px}
+</style>
+<section id="v-listen" class="view" hidden><div class="sec"><div class="wrap">
+<h2>مختبر الاستماع</h2>
+<p class="lead">اختر تسجيلاً، اقرأ الأسئلة العشرة أولاً، ثم اضغط تشغيل. يمكنك التحكم بالسرعة وإعادة التشغيل كما تشاء، وبعد التصحيح يظهر لك الدليل من النص لكل سؤال. (التسجيلات من تأليفي على نمط الاختبار ومواضيع الوحدات، وليست أسئلة الاختبار الحقيقي.)</p>
+<div id="ttsWarn"></div>
+<div class="picker" id="picker"></div>
+<div id="lab"></div>
+</div></div></section>
+
+<!-- NUMBERS -->
+<style>
+.nbox{background:var(--card);border-radius:16px;padding:20px;display:grid;gap:14px;max-width:720px}
+.nrow{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.big{font:800 44px "Hanken Grotesk";direction:ltr}
+.pairs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.pairs .opt{text-align:center;font:800 28px "Hanken Grotesk"}
+table{border-collapse:collapse;width:100%}th,td{text-align:start;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}th{font-size:14px;color:var(--mute);font-weight:500}
+</style>
+<section id="v-numbers" class="view" hidden><div class="sec"><div class="wrap">
+<h2>تدريب سماع الأرقام</h2>
+<p class="lead">أسئلة التواريخ والأسعار والنسب ودرجات الحرارة هي أسهل درجات تضيع. اسمع الرقم واكتبه بالأرقام (مثال: 31.5 أو 1/2 أو 6001).</p>
+<div class="nbox">
+<div class="nrow"><label>النوع <select id="nType"><option value="mix">مختلط</option><option value="teen">13 أم 30؟ (teen / ty)</option><option value="pct">نسب مئوية</option><option value="temp">درجات حرارة</option><option value="year">سنوات</option><option value="price">أسعار</option><option value="big">أرقام كبيرة</option><option value="dec">كسور عشرية</option><option value="frac">كسور</option></select></label>
+<span id="nScore" class="chip" style="font-size:15px">0 / 0</span></div>
+<div class="nrow"><button class="btn pri" id="nPlay">▶ اسمع</button><button class="btn" id="nNext">سؤال جديد</button></div>
+<div id="nArea"></div>
+<div id="nFb"></div>
+</div>
+<h3 style="margin-top:30px">قواعد نطق الأرقام (من ملف الوحدة 6)</h3>
+<div class="scroll"><table class="en"><thead><tr><th>Feature</th><th>Say it like this</th></tr></thead><tbody>
+<tr><td>Fractions</td><td>1/2 = a half / one half · 1/3 = a third · 3/4 = three quarters</td></tr>
+<tr><td>Decimals</td><td>0.27 = nought point two seven · 31.5 = thirty-one point five</td></tr>
+<tr><td>Zero in sequences</td><td>0044 = zero zero four four</td></tr>
+<tr><td>Percentages</td><td>27% = twenty-seven percent</td></tr>
+<tr><td>Large numbers</td><td>6,001 = six thousand and one</td></tr>
+<tr><td>Decimal with zero</td><td>0.01 = nought point zero one</td></tr>
+<tr><td>Teen vs ty</td><td>thir<b>TEEN</b> (stress at the end, long "een") vs <b>THIR</b>ty (stress at the start, short "ty")</td></tr>
+</tbody></table></div>
+</div></div></section>
+
+<!-- VOCAB -->
+<style>
+.vtools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.tag{font:inherit;font-size:14px;min-height:40px;padding:6px 14px;border-radius:20px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}.tag.on{background:var(--band);color:#fff;border-color:var(--band)}
+.vgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:10px}
+.vc{background:var(--card);border-radius:14px;padding:14px;display:grid;gap:6px;align-content:start;border:2px solid transparent}
+.vc.known{border-color:var(--ok)}
+.vc .w{font:800 21px "Hanken Grotesk";direction:ltr;text-align:left}.vc .w small{font-weight:400;font-size:13px;color:var(--mute)}
+.vc .ar{font-weight:700;font-size:17px}.vc .ar.hide{filter:blur(7px);cursor:pointer}
+.vc .eg{font-size:14px;color:var(--mute)}
+.vc .row{display:flex;gap:6px}.vc .row button{font:inherit;font-size:13px;min-height:36px;padding:4px 10px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+</style>
+<section id="v-vocab" class="view" hidden><div class="sec"><div class="wrap">
+<h2>المفردات</h2>
+<p class="lead">كل كلمات الوحدتين 6 و7 من ملفاتك مع المعنى بالعربي ومثال. اضغط 🔊 لتسمع النطق، وفعّل "إخفاء المعنى" لتختبر نفسك.</p>
+<div class="vtools" id="vtags"></div>
+<div class="vtools"><input id="vq" placeholder="ابحث عن كلمة..." style="flex:1;max-width:320px"><label><input type="checkbox" id="vhide"> إخفاء المعنى</label><label><input type="checkbox" id="vunk"> غير المحفوظة فقط</label><span class="chip" id="vcount"></span></div>
+<div class="vgrid" id="vgrid"></div>
+</div></div></section>
+
+<!-- QUIZ -->
+<style>
+.qz{background:var(--card);border-radius:16px;padding:20px;max-width:780px}
+.qz .qq{font-size:19px;font-weight:600;margin:10px 0 14px}
+.qmeta{display:flex;justify-content:space-between;color:var(--mute);font-size:14px}
+.qbar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:8px 0}.qbar i{display:block;height:100%;background:var(--acc)}
+</style>
+<section id="v-quiz" class="view" hidden><div class="sec"><div class="wrap">
+<h2>الكويزات</h2>
+<p class="lead">أسئلة من ملفات الأستاذ (مفردات وقواعد الوحدتين 6 و7) مع شرح بالعربي لكل إجابة. اختر القسم والعدد.</p>
+<div class="vtools" id="qtags"></div>
+<div class="vtools"><label>عدد الأسئلة <select id="qn"><option>10</option><option selected>20</option><option value="999">الكل</option></select></label><button class="btn pri" id="qstart">ابدأ الكويز</button></div>
+<div id="qz"></div>
+</div></div></section>
+
+<!-- GRAMMAR -->
+<style>
+.gcard{background:var(--card);border-radius:14px;padding:18px}
+.gcard ul{margin:6px 0;padding-inline-start:20px}.gcard li{margin:3px 0}
+.gcard .en{background:var(--bg);border-radius:8px;padding:8px 12px;margin:8px 0;font-size:15px}
+.x{color:var(--bad);text-decoration:line-through}.v{color:var(--ok);font-weight:600}
+</style>
+<section id="v-grammar" class="view" hidden><div class="sec"><div class="wrap">
+<h2>ملخص القواعد</h2>
+<p class="lead">القواعد تفيدك في الكويز، وتفيدك أيضاً في الاستماع: سؤال المشاعر يعتمد على ‎-ed/-ing‎، وسؤال "When...?" يعتمد على الماضي، وسؤال "According to" غالباً فيه should/must.</p>
+<div class="grid">
+<div class="gcard"><h3>U6 · المقارنة والتفضيل</h3><ul>
+<li>صفة قصيرة: ‎-er than / the -est‎</li><li>صفة طويلة: more / the most</li><li>big → bigger (مضاعفة الحرف) · happy → happier</li><li>شاذة: good → better → best · bad → worse → worst</li><li>المساواة: as + صفة + as · النفي: not as ... as</li></ul>
+<div class="en">Our online prices are <b>as low as</b> the competitor's.<br>Customer trust is <b>the most important</b> factor.</div></div>
+<div class="gcard"><h3>U6 · less أم fewer؟</h3><ul><li><b>less</b> مع غير المعدود: time, money, stress, profit</li><li><b>fewer</b> مع الجمع المعدود: customers, complaints, mistakes</li><li>استخدم <b>than</b> وليس then بعد المقارنة</li></ul>
+<div class="en">The new system wastes <b>less</b> time. · We made <b>fewer</b> mistakes.</div></div>
+<div class="gcard"><h3>U6 · المضارع البسيط والماضي البسيط</h3><ul><li>المضارع للحقائق والروتين: he/she/it + s</li><li>السؤال والنفي: do/does + فعل مجرد</li><li>الماضي لحدث منتهٍ بوقت محدد: ‎-ed‎ أو شاذ (grow → grew)</li><li>بعد did / did not: فعل مجرد</li><li>When في البداية = فاصلة بعدها</li></ul>
+<div class="en">Today the business <b>employs</b> 80 people, but it <b>employed</b> only five in 2020.<br><b>When</b> sales increased<b>,</b> the company hired more staff.</div></div>
+<div class="gcard"><h3>U7 · صفات ‎-ed‎ و ‎-ing‎</h3><ul><li><b>-ed</b> = شعور الشخص (I am bored)</li><li><b>-ing</b> = الشيء المسبب للشعور (The lecture is boring)</li><li>surprise → surprising · worry → worried / worrying</li></ul>
+<div class="en"><span class="x">I am interesting in science.</span> → <span class="v">I am interested in science.</span></div>
+<p style="margin:4px 0;font-size:14px">في الاستماع: "How does she feel?" → الجواب دائماً بصيغة ‎-ed‎ (excited, worried, bored).</p></div>
+<div class="gcard"><h3>U7 · الماضي المستمر</h3><ul><li>was/were + verb-ing لحدث كان مستمراً</li><li>الحدث الطويل = مستمر، والقصير الذي قطعه = بسيط</li><li><b>while</b> + مستمر غالباً · <b>when</b> + بسيط غالباً</li></ul>
+<div class="en">The phone <b>rang</b> while I <b>was giving</b> a presentation.<br><span class="x">They was designing</span> → <span class="v">They were designing</span></div></div>
+<div class="gcard"><h3>U7 · العبارات الاسمية مع OF</h3><ul><li>الاسم الأول هو الأساس: the manager <b>of</b> the company</li><li>جزء من كل: the top of the page</li><li>كمية: a glass of water · a number of …</li></ul>
+<div class="en"><span class="x">the director the school</span> → <span class="v">the director of the school</span></div></div>
+<div class="gcard"><h3>U7 · أفعال الضرورة (Modals)</h3>
+<div class="scroll"><table class="en" style="font-size:14px"><tbody>
+<tr><td><b>have to / has to</b></td><td>necessary</td></tr><tr><td><b>must</b></td><td>strong necessity</td></tr><tr><td><b>don't have to</b></td><td>not necessary (not forbidden!)</td></tr><tr><td><b>must not</b></td><td>prohibited</td></tr><tr><td><b>should</b></td><td>advice</td></tr><tr><td><b>had to</b></td><td>past necessity (not "must")</td></tr><tr><td><b>It is important to</b> + verb</td><td>academic suggestion</td></tr></tbody></table></div>
+<p style="margin:4px 0;font-size:14px">السؤال: <span class="en" style="display:inline;padding:0 4px">Does she have to…?</span> وليس Has she to…</p></div>
+</div>
+</div></div></section>
+
+<!-- MOCK -->
+<section id="v-mock" class="view" hidden><div class="sec"><div class="wrap">
+<h2>اختبار تجريبي</h2>
+<p class="lead">ظروف قريبة من الاختبار الحقيقي: تسجيل عشوائي، تشغيلان فقط، سرعة طبيعية، ومؤقت 30 دقيقة. لا يظهر النص إلا بعد التصحيح.</p>
+<div class="actions" style="margin-bottom:16px"><button class="btn acc" id="mockGo">اختبار جديد عشوائي</button></div>
+<div id="mockArea"></div>
+</div></div></section>
+</main>
+
+<script>
+{
+/* ---------- storage ---------- */
+const KEY="elpr130_v1";
+let ST={best:{},known:{},quiz:{}};
+try{const s=JSON.parse(localStorage.getItem(KEY)||"null");if(s)ST=Object.assign(ST,s)}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ST))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=s=>document.querySelector(s);
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+
+/* ---------- speech ---------- */
+const TTS={ok:"speechSynthesis" in window,rate:.9,tok:0};
+function pickV(n){
+  if(!TTS.ok)return null;
+  const vs=speechSynthesis.getVoices().filter(x=>/^en([-_]|$)/i.test(x.lang));
+  if(!vs.length)return null;
+  const pref=x=>/en[-_]GB/i.test(x.lang)?0:/en[-_]US/i.test(x.lang)?1:2;
+  const s=[...vs].sort((a,b)=>pref(a)-pref(b));
+  const fem=/female|samantha|serena|karen|moira|tessa|zira|susan|libby|sonia|jenny|aria|kate|victoria|fiona|hazel|emma|natasha|clara|martha/i;
+  const mal=/\bmale|daniel|alex|fred|david|mark|guy|ryan|thomas|arthur|oliver|george|james|rishi|aaron|tom\b/i;
+  const m=s.find(x=>mal.test(x.name)&&!/female/i.test(x.name))||s[0];
+  if(n===0)return m;
+  return s.find(x=>fem.test(x.name))||s.find(x=>x!==m)||s[0];
+}
+if(TTS.ok){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>{}}
+function hush(){TTS.tok++;if(TTS.ok)speechSynthesis.cancel()}
+function say(lines,onStep,onEnd){
+  if(!TTS.ok)return;
+  speechSynthesis.cancel();const my=++TTS.tok;
+  const parts=[];lines.forEach((l,i)=>l.t.replace(/([.!?])\s+/g,"$1|").split("|").forEach(t=>t.trim()&&parts.push({v:l.v,t,i})));
+  let k=0;
+  const next=()=>{
+    if(my!==TTS.tok)return;
+    if(k>=parts.length){onEnd&&onEnd();return}
+    const p=parts[k++];onStep&&onStep(k/parts.length);
+    const u=new SpeechSynthesisUtterance(p.t);const vv=pickV(p.v);
+    if(vv){u.voice=vv;u.lang=vv.lang}else u.lang="en-GB";
+    u.rate=TTS.rate;u.pitch=p.v?1.15:.92;
+    const gap=parts[k]&&parts[k].i!==p.i?500:120;
+    u.onend=()=>setTimeout(next,gap);u.onerror=u.onend;
+    speechSynthesis.speak(u);
+  };
+  next();
+}
+const sayOne=(t,v=0)=>say([{v,t}]);
+
+/* ---------- question types ---------- */
+const TYPES=[
+["Main idea","What is the speaker mainly talking about?","استمع لأول 2-3 جمل جيداً؛ المتحدث يعلن موضوعه في البداية غالباً (Today I want to talk about...). الخيارات الخاطئة تكون تفاصيل صغيرة ذُكرت أو لم تُذكر.","Today, I'm going to talk about · This programme is about"],
+["According to the speaker","According to the speaker, people waste the most time ____.","الجواب هو ما قاله المتحدث، وليس رأيك أو معلوماتك العامة. انتبه لكلمات التفضيل: the most, the biggest, the main.","the most · the main · the biggest"],
+["Specific details","About ____ of the workers check their emails every hour.","اكتب الأرقام على الورقة أثناء الاستماع، لأن التسجيل يذكر أكثر من رقم ليشتّتك. اربط كل رقم بالكلمة التي تأتي معه.","percent · point · thousand · hundred"],
+["Temperature","What was the temperature on Monday?","الفخ الكلاسيكي 13 / 30. في thirTEEN النبرة على آخر الكلمة، وفي THIRty على أولها. اربط الرقم باليوم الصحيح.","degrees · Celsius · minus"],
+["Time (When...?)","When did he start his business?","السنوات تُقرأ هكذا: twenty eighteen أو two thousand and eighteen. انتبه لـ in / since / until، وللفعل المرتبط بالسنة (started أو finished؟).","in · since · until · last year · ago"],
+["Reasons (Why...?)","Why didn't companies use robots in the past?","انتظر كلمات السبب. الجواب غالباً يأتي بعدها مباشرة وبكلمات مختلفة عن الخيار (paraphrase).","because · so · the reason is · that's why · due to"],
+["Fact or opinion","Which sentence is an opinion?","الرأي فيه كلمات مثل I think و In my opinion و should و best/worst. أما الحقيقة فتكون أرقاماً أو تواريخ أو أشياء يمكن التحقق منها.","I think · I believe · in my opinion · personally · I feel"],
+["Speaker's attitude","How does the woman feel about the new design?","الجواب صفة ‎-ed‎ (excited, worried, bored). انتبه لنبرة الصوت وكلمات مثل amazing! أو oh no.","I can't wait · I'm a bit worried · that's amazing"],
+["Note completion","Advice for the shop: use social media to find new ____.","الكلمة الناقصة تُقال كما هي تقريباً. توقّع نوعها مسبقاً (اسم؟ جمع؟ رقم؟) واستبعد الخيار الذي لا يناسب المعنى.","first · second · my advice is · you should"]
+];
+$("#types").innerHTML=TYPES.map(t=>`<div class="card"><h3 class="en" style="justify-content:flex-start">${t[0]}</h3><div class="ex en">${t[1]}</div><p style="margin:6px 0">${t[2]}</p><div class="sig">كلمات تنبّهك: <code class="en" style="display:inline">${t[3]}</code></div></div>`).join("");
+
+/* hero bars */
+(()=>{let h="";for(let i=0;i<38;i++){const v=18+Math.abs(Math.sin(i*.7)*58+Math.cos(i*1.9)*30);h+=`<rect x="${36+i*9.4}" y="${105-v/2}" width="5" height="${v}" rx="2.5" fill="${i<15?"#ffd23f":"rgba(255,255,255,.45)"}"/>`}$("#bars").innerHTML=h})();
+
+/* ---------- recordings ---------- */
+const RECS=[
+{id:"r1",unit:"Unit 6 · Business",title:"How do we spend time at work?",kind:"Monologue · lecture",who:{A:"Lecturer"},v:{A:0},lines:[
+["A","Good morning, everyone. Today I want to talk about how people spend time at work. Last year, a company called WorkWell did a survey of two thousand office employees. The results were really surprising."],
+["A","First, emails. About forty-eight percent of the workers check their emails every hour. Only fifteen percent check them two or three times a day."],
+["A","According to the survey, people waste the most time in meetings. They spend about thirty-one hours every month in meetings. That is more than the time they waste on the internet or on the phone."],
+["A","Why do meetings waste so much time? The main reason is that many meetings don't have a clear goal. People talk, but nobody makes a decision."],
+["A","Employees also said that a messy office makes them feel stressed. And the average employee takes a break of only twenty minutes a day. In my opinion, companies should give employees longer breaks."],
+["A","The survey started in twenty eighteen and finished in twenty twenty."],
+["A","So, what is the solution? First, managers should write down a goal before every meeting. Second, employees should turn off email notifications for two hours a day. I personally think these simple changes can make workers happier and more productive."]],
+qs:[
+{t:"Main idea",q:"What is the speaker mainly talking about?",o:["how people spend time at work","a new email app","how to get a higher salary"],a:0,ev:"Today I want to talk about how people spend time at work.",why:"الجملة الأولى أعلنت الموضوع."},
+{t:"Specific details",q:"About ____ of the workers check their emails every hour.",o:["15%","31.5%","48%"],a:2,ev:"About forty-eight percent of the workers check their emails every hour.",why:"15% هم الذين يفحصون مرتين أو ثلاثاً في اليوم: فخ."},
+{t:"According to the speaker",q:"According to the speaker, people waste the most time ____.",o:["on the internet","in meetings","on the phone"],a:1,ev:"people waste the most time in meetings",why:"الإنترنت والهاتف ذُكرا للمقارنة فقط."},
+{t:"Specific details",q:"How many hours a month do people spend in meetings?",o:["13","30","31"],a:2,ev:"about thirty-one hours every month",why:"thirty-one، وليس thirty ولا thirteen."},
+{t:"Reasons (Why...?)",q:"Why do meetings waste so much time?",o:["They are too long.","They don't have a clear goal.","There are too many people."],a:1,ev:"The main reason is that many meetings don't have a clear goal.",why:"كلمة The main reason أعطتك الجواب مباشرة."},
+{t:"Specific details",q:"How many employees took part in the survey?",o:["200","2,000","20,000"],a:1,ev:"a survey of two thousand office employees",why:"two thousand = 2,000"},
+{t:"Specific details",q:"How long is the average employee's break?",o:["15 minutes","20 minutes","50 minutes"],a:1,ev:"a break of only twenty minutes a day",why:"twenty. أما fifteen فكانت نسبة مئوية."},
+{t:"Time (When...?)",q:"When did the survey start?",o:["in 2015","in 2018","in 2020"],a:1,ev:"The survey started in twenty eighteen and finished in twenty twenty.",why:"2020 هي سنة الانتهاء وليست البداية."},
+{t:"Fact or opinion",q:"Which sentence is an opinion?",o:["About 48% of workers check emails every hour.","The survey finished in 2020.","Companies should give employees longer breaks."],a:2,ev:"In my opinion, companies should give employees longer breaks.",why:"In my opinion و should علامتا رأي، والباقي أرقام وحقائق."},
+{t:"Note completion",q:"Advice for managers: write down a ____ before every meeting.",o:["goal","salary","break"],a:0,ev:"managers should write down a goal before every meeting",why:"goal كلمة من مفردات الوحدة 6."}]},
+
+{id:"r2",unit:"Unit 6 · Business",title:"Help for a small bakery",kind:"Dialogue · adviser and owner",who:{A:"Omar",B:"Sara"},v:{A:0,B:1},lines:[
+["B","Hi Omar. Thanks for meeting me. How can I help?"],
+["A","Thanks, Sara. My bakery isn't doing well. Last year we made a profit of twelve thousand riyals, but this year we can only just get by."],
+["B","I see. When did you open the bakery?"],
+["A","My father opened it in twenty fifteen. I took over the business in twenty nineteen."],
+["B","And what is your biggest strength?"],
+["A","Our bread. Customers say it's better than the bread in the supermarket. But we often run out of bread before eleven a.m."],
+["B","That's a big weakness. You're losing customers because they can't find bread. How many customers do you have a day?"],
+["A","About one hundred and fifty. Three years ago it was two hundred and fifty."],
+["B","Do you use social media?"],
+["A","No. I don't have time. I work twelve hours a day, and honestly, I'm really worried about the future."],
+["B","Don't worry. Here's my advice. First, use social media to find new customers. It's cheaper than newspaper adverts. Second, hire one more employee in the morning, so you don't run out of bread. Third, offer online orders. A small cafe near you did this, and its sales went up by thirty percent."],
+["A","Thirty percent? That's amazing! I'm really excited to try it."]],
+qs:[
+{t:"Main idea",q:"What are the speakers mainly talking about?",o:["how to bake better bread","problems at a bakery and some advice","opening a new supermarket"],a:1,ev:"My bakery isn't doing well... Here's my advice.",why:"المحادثة كلها عن مشكلة المخبز والنصائح."},
+{t:"Specific details",q:"How much profit did the bakery make last year?",o:["2,000 riyals","12,000 riyals","20,000 riyals"],a:1,ev:"a profit of twelve thousand riyals",why:"twelve thousand = 12,000"},
+{t:"Time (When...?)",q:"When did Omar take over the business?",o:["in 2015","in 2019","in 2020"],a:1,ev:"I took over the business in twenty nineteen.",why:"2015 هي سنة افتتاح الأب للمخبز."},
+{t:"Reasons (Why...?)",q:"Why is the bakery losing customers?",o:["It often runs out of bread.","Its prices are too high.","The shop is messy."],a:0,ev:"You're losing customers because they can't find bread.",why:"because أعطتك السبب، وrun out of = ينفد."},
+{t:"Specific details",q:"How many customers does the bakery have a day now?",o:["115","150","250"],a:1,ev:"About one hundred and fifty. Three years ago it was two hundred and fifty.",why:"250 كان العدد قبل ثلاث سنوات."},
+{t:"Specific details",q:"How many hours a day does Omar work?",o:["10","12","20"],a:1,ev:"I work twelve hours a day",why:"twelve = 12"},
+{t:"Speaker's attitude",q:"How does Omar feel about the future (before the advice)?",o:["excited","bored","worried"],a:2,ev:"honestly, I'm really worried about the future.",why:"صرّح بها: worried."},
+{t:"Note completion",q:"Advice for the shop: use social media to find new ____.",o:["customers","colleagues","offices"],a:0,ev:"use social media to find new customers",why:"هذا السؤال نفسه موجود في نموذج الأستاذ."},
+{t:"Specific details",q:"The cafe's sales went up by ____.",o:["13%","30%","40%"],a:1,ev:"its sales went up by thirty percent",why:"THIRty: النبرة على أول الكلمة."},
+{t:"Speaker's attitude",q:"How does Omar feel at the end?",o:["excited","frustrated","bored"],a:0,ev:"That's amazing! I'm really excited to try it.",why:"تغيّر شعوره في النهاية، فانتبه لأي جزء يسأل عنه السؤال."}]},
+
+{id:"r3",unit:"Unit 7 · People",title:"Amazing People: a young inventor",kind:"Monologue · radio programme",who:{A:"Presenter"},v:{A:1},lines:[
+["A","Welcome to Amazing People. Today's programme is about Layla Hassan, a young entrepreneur and inventor from Jeddah."],
+["A","Layla was born in nineteen ninety-eight. When she was fifteen, she was looking after her grandmother, who was nearly blind. While she was helping her grandmother one day, she had an idea: a smart walking stick that speaks."],
+["A","In twenty eighteen, while she was studying engineering at university, she designed her first device. It wasn't easy. Her first design didn't work well because it was too complicated and too heavy. Layla felt really frustrated, but she didn't give up."],
+["A","In twenty twenty-one, she set up her own company, called SeeWay. Today, the stick costs three hundred and forty riyals, and more than six thousand people use it."],
+["A","Why is it so popular? Because it is simple to use and cheaper than other devices."],
+["A","Layla says: you don't have to be rich to have a good idea, but you must be patient."],
+["A","In my opinion, she is one of the most inspiring young people in the country. Her next goal is to reach twenty thousand users by twenty twenty-seven."]],
+qs:[
+{t:"Main idea",q:"What is the programme mainly about?",o:["a weather report","a young inventor","a sports tournament"],a:1,ev:"Today's programme is about Layla Hassan, a young entrepreneur and inventor",why:"أعلن موضوعه في أول جملة."},
+{t:"Time (When...?)",q:"When was Layla born?",o:["in 1989","in 1998","in 2008"],a:1,ev:"Layla was born in nineteen ninety-eight.",why:"nineteen ninety-eight = 1998"},
+{t:"Reasons (Why...?)",q:"Why did Layla get the idea for her invention?",o:["Her grandmother couldn't see well.","A teacher asked her to make it.","She broke her leg."],a:0,ev:"she was looking after her grandmother, who was nearly blind",why:"blind = لا يرى. الخيار صاغها بكلمات أخرى."},
+{t:"Reasons (Why...?)",q:"Why didn't her first design work well?",o:["It was too expensive.","It was too slow.","It was too complicated and heavy."],a:2,ev:"because it was too complicated and too heavy",why:"complicated من مفردات الوحدة 7."},
+{t:"Speaker's attitude",q:"How did Layla feel about her first design?",o:["relaxed","frustrated","excited"],a:1,ev:"Layla felt really frustrated, but she didn't give up.",why:"frustrated = محبَطة (‎-ed‎ للشعور)."},
+{t:"Time (When...?)",q:"When did she set up her company?",o:["in 2018","in 2019","in 2021"],a:2,ev:"In twenty twenty-one, she set up her own company",why:"2018 سنة التصميم الأول."},
+{t:"Specific details",q:"How much does the stick cost today?",o:["34 riyals","304 riyals","340 riyals"],a:2,ev:"the stick costs three hundred and forty riyals",why:"three hundred and forty = 340"},
+{t:"According to the speaker",q:"According to Layla, you must be ____.",o:["rich","patient","lucky"],a:1,ev:"you don't have to be rich to have a good idea, but you must be patient.",why:"don't have to be rich = ليس ضرورياً أن تكون غنياً، وهذا فخ."},
+{t:"Fact or opinion",q:"Which sentence is an opinion?",o:["Layla was born in 1998.","She is one of the most inspiring young people in the country.","The stick costs 340 riyals."],a:1,ev:"In my opinion, she is one of the most inspiring young people",why:"In my opinion مع صيغة التفضيل = رأي."},
+{t:"Note completion",q:"Layla's next goal: reach ____ users by 2027.",o:["2,000","12,000","20,000"],a:2,ev:"reach twenty thousand users by twenty twenty-seven",why:"twenty thousand = 20,000"}]},
+
+{id:"r4",unit:"Theme · Weather",title:"Weather and our mood",kind:"Monologue · weekly report",who:{A:"Reporter"},v:{A:0},lines:[
+["A","Good evening, and welcome to this week's weather and life report. Tonight, I want to talk about the weather and how it changes our mood."],
+["A","First, let's look back at this week. On Monday, it was cold and cloudy in the city, and the temperature was only thirteen degrees. On Tuesday, it was a little warmer, at eighteen degrees. Then on Wednesday, the sun came out, and the temperature went up to thirty degrees."],
+["A","Scientists say the weather really affects how we feel. A study in twenty sixteen found that sixty percent of people feel happier on sunny days. According to the same study, people feel the most tired on rainy days."],
+["A","Why is that? The scientists say it's because there is less sunlight, so our bodies produce less energy."],
+["A","Now, the weekend. On Friday, it will be very hot, around forty-one degrees. I'm a little worried, because many families are planning picnics, and that heat can be dangerous."],
+["A","My advice? Go outside for fifteen minutes a day when the weather is good. And on hot days, drink a lot of water. I personally think spring is the best season of the year here."]],
+qs:[
+{t:"Main idea",q:"What is the speaker mainly talking about?",o:["weather and mood","a new phone app","a famous inventor"],a:0,ev:"I want to talk about the weather and how it changes our mood.",why:"نفس سؤال النموذج الرسمي."},
+{t:"Temperature",q:"What was the temperature in the city on Monday?",o:["13°C","30°C","33°C"],a:0,ev:"On Monday... the temperature was only thirteen degrees.",why:"thirTEEN، والدليل أيضاً أن الجو كان cold and cloudy."},
+{t:"Temperature",q:"What was the temperature on Wednesday?",o:["13°C","18°C","30°C"],a:2,ev:"on Wednesday, the sun came out, and the temperature went up to thirty degrees.",why:"THIRty، ومعه sun came out."},
+{t:"Time (When...?)",q:"When was the study?",o:["in 2006","in 2016","in 2019"],a:1,ev:"A study in twenty sixteen",why:"twenty sixteen = 2016"},
+{t:"Specific details",q:"About ____ of people feel happier on sunny days.",o:["16%","40%","60%"],a:2,ev:"sixty percent of people feel happier on sunny days",why:"sixty = 60"},
+{t:"According to the speaker",q:"According to the study, people feel the most tired on ____ days.",o:["rainy","windy","hot"],a:0,ev:"people feel the most tired on rainy days",why:"the most tired هي كلمة التفضيل التي تنتظرها."},
+{t:"Reasons (Why...?)",q:"Why do people feel tired on those days?",o:["They work more.","There is less sunlight.","It is too noisy."],a:1,ev:"it's because there is less sunlight",why:"because مباشرة قبل الجواب."},
+{t:"Speaker's attitude",q:"How does the speaker feel about the weather on Friday?",o:["excited","bored","worried"],a:2,ev:"I'm a little worried, because many families are planning picnics",why:"a little worried = قلق قليلاً."},
+{t:"Fact or opinion",q:"Which sentence is an opinion?",o:["It was cloudy on Monday.","Spring is the best season of the year here.","The study was in 2016."],a:1,ev:"I personally think spring is the best season of the year here.",why:"I personally think + best = رأي."},
+{t:"Note completion",q:"Advice: go outside for ____ minutes a day.",o:["5","15","50"],a:1,ev:"Go outside for fifteen minutes a day",why:"fifTEEN. في fifty تكون النبرة على أول الكلمة."}]},
+
+{id:"r5",unit:"Theme · Festivals & cities",title:"A weekend at the festival",kind:"Dialogue · two friends",who:{A:"Ahmed",B:"Hana"},v:{A:0,B:1},lines:[
+["A","Hi Hana! How was the food festival?"],
+["B","It was fascinating! It's the biggest festival in the city."],
+["A","When does it start?"],
+["B","This year it started on the fourteenth of May, and it finishes on the second of June."],
+["A","How much are the tickets?"],
+["B","Adults pay forty-five riyals, and children pay fifteen. Last year adults paid fifty, so it's cheaper now."],
+["A","Was it crowded?"],
+["B","Very! About eighty thousand visitors came on the first weekend. Honestly, I think the city is too crowded during festivals."],
+["A","Why did you go?"],
+["B","My cousin is a chef, and he was cooking at the festival. While I was watching his show, it started to rain!"],
+["A","Rain? In May?"],
+["B","Yes, it was really surprising. But the show was amazing."],
+["A","I'm so bored at home this weekend. Should I go?"],
+["B","Yes, you should! But you must buy your ticket online. You can't buy tickets at the gate. And you don't have to bring food, there's lots there!"]],
+qs:[
+{t:"Main idea",q:"What are the speakers mainly talking about?",o:["a new restaurant","a city festival","the weather in May"],a:1,ev:"How was the food festival?",why:"المطر تفصيلة جانبية."},
+{t:"Time (When...?)",q:"When did the festival start?",o:["on 4 May","on 14 May","on 2 June"],a:1,ev:"it started on the fourteenth of May",why:"2 June هو تاريخ الانتهاء."},
+{t:"Specific details",q:"How much is an adult ticket this year?",o:["15 riyals","45 riyals","50 riyals"],a:1,ev:"Adults pay forty-five riyals... Last year adults paid fifty",why:"50 سعر السنة الماضية، و15 للأطفال."},
+{t:"Specific details",q:"How many visitors came on the first weekend?",o:["8,000","18,000","80,000"],a:2,ev:"About eighty thousand visitors",why:"eighty thousand = 80,000"},
+{t:"Reasons (Why...?)",q:"Why did Hana go to the festival?",o:["She won a free ticket.","Her cousin was cooking there.","She works there."],a:1,ev:"My cousin is a chef, and he was cooking at the festival.",why:"جوابها على سؤال Why did you go."},
+{t:"Specific details",q:"What happened while Hana was watching the show?",o:["It started to rain.","Her phone rang.","The lights went out."],a:0,ev:"While I was watching his show, it started to rain!",why:"ماضٍ مستمر + ماضٍ بسيط، من قواعد الوحدة 7."},
+{t:"Fact or opinion",q:"Which sentence is an opinion?",o:["The festival started on 14 May.","Adults pay 45 riyals.","I think the city is too crowded during festivals."],a:2,ev:"Honestly, I think the city is too crowded during festivals.",why:"يشبه مثال النموذج الرسمي (I personally feel...)."},
+{t:"Speaker's attitude",q:"How does Ahmed feel this weekend?",o:["excited","bored","worried"],a:1,ev:"I'm so bored at home this weekend.",why:"bored = يشعر بالملل."},
+{t:"According to the speaker",q:"According to Hana, visitors must ____.",o:["buy tickets online","bring their own food","arrive early"],a:0,ev:"you must buy your ticket online",why:"don't have to bring food = ليس ضرورياً، وهذا فخ."},
+{t:"Speaker's attitude",q:"How does Hana feel about the festival?",o:["She thought it was fascinating.","She was frustrated.","She was tired."],a:0,ev:"It was fascinating!",why:"أول كلمة قالتها."}]},
+
+{id:"r6",unit:"Unit 6 · Business & technology",title:"Robots at work",kind:"Monologue · talk",who:{A:"Speaker"},v:{A:1},lines:[
+["A","Hello everyone. Today, I'm going to talk about robots in the workplace, and how they are changing business."],
+["A","Why didn't companies use robots in the past? The main reason is that they were very expensive. In nineteen ninety, one factory robot cost about five hundred thousand dollars. Today, a similar robot costs about twenty-five thousand dollars."],
+["A","Because robots are cheaper now, more companies use them. In twenty twenty, about three million robots were working in factories around the world. A recent report says that twenty-seven percent of companies plan to buy robots in the next two years."],
+["A","According to the report, robots are best at boring, repetitive jobs, like packing boxes. Humans are still better at creative jobs."],
+["A","Of course, some workers are worried. They think robots will take their jobs. But I personally feel that robots will create new jobs, for example engineers and designers."],
+["A","Finally, a new phone app called RoboHelp lets managers control robots from their phones. It was launched in twenty twenty-three."]],
+qs:[
+{t:"Main idea",q:"What is the speaker mainly talking about?",o:["robots in the workplace","a famous inventor","how to make an app"],a:0,ev:"I'm going to talk about robots in the workplace",why:"التطبيق تفصيلة في النهاية فقط."},
+{t:"Reasons (Why...?)",q:"Why didn't companies use robots in the past?",o:["They were slow.","They were expensive.","They were too big."],a:1,ev:"The main reason is that they were very expensive.",why:"نفس سؤال النموذج الرسمي."},
+{t:"Specific details",q:"How much did a factory robot cost in 1990?",o:["$50,000","$500,000","$5,000,000"],a:1,ev:"about five hundred thousand dollars",why:"five hundred thousand = 500,000"},
+{t:"Specific details",q:"How much does a similar robot cost today?",o:["$2,500","$25,000","$250,000"],a:1,ev:"about twenty-five thousand dollars",why:"twenty-five thousand = 25,000"},
+{t:"Specific details",q:"How many robots were working in factories in 2020?",o:["3 million","13 million","30 million"],a:0,ev:"about three million robots",why:"three million"},
+{t:"Specific details",q:"____ of companies plan to buy robots in the next two years.",o:["17%","27%","72%"],a:1,ev:"twenty-seven percent of companies",why:"twenty-seven = 27"},
+{t:"According to the speaker",q:"According to the report, robots are best at ____ jobs.",o:["creative","dangerous","boring, repetitive"],a:2,ev:"robots are best at boring, repetitive jobs",why:"creative للبشر."},
+{t:"Speaker's attitude",q:"How do some workers feel about robots?",o:["worried","excited","relaxed"],a:0,ev:"some workers are worried. They think robots will take their jobs.",why:"worried = قلقون."},
+{t:"Fact or opinion",q:"Which sentence is an opinion?",o:["In 2020, about 3 million robots worked in factories.","Robots will create new jobs.","RoboHelp was launched in 2023."],a:1,ev:"I personally feel that robots will create new jobs",why:"I personally feel = رأي."},
+{t:"Time (When...?)",q:"When was the RoboHelp app launched?",o:["in 2013","in 2020","in 2023"],a:2,ev:"It was launched in twenty twenty-three.",why:"twenty twenty-three = 2023"}]}
+];
+
+/* ---------- test component ---------- */
+let cleanup=()=>{};
+function mountTest(el,rec,mode){
+  cleanup();hush();
+  let plays=0,playing=false,paused=false,done=false,left=1800,timer=null;
+  const ans=Array(rec.qs.length).fill(-1);const max=mode==="mock"?2:Infinity;
+  if(mode==="mock")TTS.rate=1;
+  el.innerHTML=`<div class="player"><div class="ph"><div><b class="en" style="font-size:20px">${rec.title}</b><small>${rec.unit} · ${rec.kind}</small></div>${mode==="mock"?'<div class="clock" id="clk">30:00</div>':""}</div>
+  <div class="ctrl"><button class="btn pri" data-a="play">▶ تشغيل</button><button class="btn" data-a="pause">⏸ إيقاف مؤقت</button><button class="btn" data-a="stop">⏹ إيقاف</button>
+  ${mode==="lab"?`<label>السرعة <select data-a="rate">${[.75,.9,1,1.1].map(r=>`<option value="${r}" ${r===TTS.rate?"selected":""}>${r}</option>`).join("")}</select></label>`:""}<span class="plays"></span></div><div class="bar"><i></i></div></div>
+  <ol class="qs">${rec.qs.map((q,i)=>`<li class="q"><span class="chip en" style="display:inline-block">${q.t}</span><p class="en">${q.q}</p><div class="opts">${q.o.map((o,j)=>`<button class="opt en" data-i="${i}" data-j="${j}"><b>${"abc"[j]}.</b> ${o}</button>`).join("")}</div><div class="fb"></div></li>`).join("")}</ol>
+  <div class="actions"><button class="btn pri" data-a="submit">تصحيح الإجابات</button>${mode==="lab"?'<button class="btn" data-a="script">عرض النص / إخفاؤه</button>':""}<button class="btn" data-a="reset">إعادة المحاولة</button></div>
+  <div class="result"></div><div class="script en" hidden>${rec.lines.map(l=>`<p><b>${rec.who[l[0]]}:</b> ${l[1]}</p>`).join("")}</div>`;
+  const bar=el.querySelector(".bar i"),pl=el.querySelector(".plays");
+  const upd=()=>{pl.textContent=mode==="mock"?`التشغيل: ${plays} / 2`:(plays?`عدد مرات التشغيل: ${plays}`:"")};upd();
+  const lines=rec.lines.map(l=>({v:rec.v[l[0]],t:l[1]}));
+  const start=()=>{
+    if(!TTS.ok){el.querySelector(".script").hidden=false;return}
+    if(paused){speechSynthesis.resume();paused=false;return}
+    if(playing)return;
+    if(plays>=max){pl.textContent="انتهت مرات التشغيل المسموحة (2)";return}
+    plays++;upd();playing=true;bar.style.width="0";
+    say(lines,p=>bar.style.width=(p*100)+"%",()=>{playing=false;bar.style.width="100%"});
+  };
+  const submit=()=>{
+    if(done)return;done=true;hush();playing=false;if(timer)clearInterval(timer);
+    let sc=0;
+    rec.qs.forEach((q,i)=>{
+      const li=el.querySelectorAll(".q")[i];const ok=ans[i]===q.a;if(ok)sc++;
+      li.querySelectorAll(".opt").forEach((b,j)=>{b.disabled=true;if(j===q.a)b.classList.add("right");else if(j===ans[i])b.classList.add("wrong")});
+      li.querySelector(".fb").innerHTML=`<b style="color:var(${ok?"--ok":"--bad"})">${ok?"صحيح":ans[i]<0?"لم تُجب":"خطأ"}</b> · ${q.why}<span class="ev en">“${q.ev}”</span>`;
+    });
+    const msg=sc>=9?"ممتاز، أنت جاهز.":sc>=7?"جيد جداً. راجع الأسئلة الخاطئة واقرأ الدليل.":"تحتاج تدريباً أكثر: أعد التسجيل بسرعة 0.75 مع قراءة النص.";
+    el.querySelector(".result").innerHTML=`<b>${sc}</b> / 10 &nbsp; ${msg}`;
+    el.querySelector(".script").hidden=false;
+    ST.best[rec.id]=Math.max(ST.best[rec.id]||0,sc);if(mode==="mock"){ST.mocks=(ST.mocks||[]).concat(sc).slice(-20)}save();renderPick();renderProg();
+    el.querySelector(".result").scrollIntoView({block:"center"});
+  };
+  el.onclick=e=>{
+    const b=e.target.closest("button");if(!b)return;
+    if(b.dataset.j!==undefined){if(done)return;const i=+b.dataset.i;ans[i]=+b.dataset.j;b.parentNode.querySelectorAll(".opt").forEach(x=>x.classList.toggle("sel",x===b));return}
+    const a=b.dataset.a;
+    if(a==="play")start();
+    else if(a==="pause"&&TTS.ok&&playing){if(paused){speechSynthesis.resume();paused=false}else{speechSynthesis.pause();paused=true}}
+    else if(a==="stop"){hush();playing=false;paused=false;bar.style.width="0"}
+    else if(a==="submit")submit();
+    else if(a==="script"){const s=el.querySelector(".script");s.hidden=!s.hidden}
+    else if(a==="reset")mountTest(el,rec,mode);
+  };
+  const rs=el.querySelector("select[data-a=rate]");if(rs)rs.onchange=()=>{TTS.rate=+rs.value};
+  if(mode==="mock"){const clk=el.querySelector("#clk");timer=setInterval(()=>{left--;clk.textContent=`${String(Math.floor(left/60)).padStart(2,"0")}:${String(left%60).padStart(2,"0")}`;if(left<=0)submit()},1000)}
+  cleanup=()=>{if(timer)clearInterval(timer);hush()};
+}
+
+/* ---------- lab picker ---------- */
+let cur=RECS[0];
+function renderPick(){$("#picker").innerHTML=RECS.map((r,i)=>`<button class="pick ${r===cur?"on":""}" data-k="${i}">${ST.best[r.id]!=null?`<span class="sc">${ST.best[r.id]}/10</span>`:""}<b class="en">${i+1}. ${r.title}</b><small>${r.unit} · ${r.kind}</small></button>`).join("")}
+$("#picker").onclick=e=>{const b=e.target.closest(".pick");if(!b)return;cur=RECS[+b.dataset.k];renderPick();mountTest($("#lab"),cur,"lab");$("#lab").scrollIntoView({block:"start"})};
+if(!TTS.ok)$("#ttsWarn").innerHTML='<div class="warn">متصفحك لا يدعم تحويل النص إلى صوت. جرّب Chrome أو Safari أو Edge. يمكنك الآن قراءة النص وحلّ الأسئلة.</div>';
+
+/* ---------- mock ---------- */
+$("#mockGo").onclick=()=>{const pool=RECS.filter(r=>ST.best[r.id]==null);const r=(pool.length?pool:RECS)[Math.floor(Math.random()*(pool.length||RECS.length))];mountTest($("#mockArea"),r,"mock")};
+
+/* ---------- numbers ---------- */
+const rnd=(a,b)=>a+Math.floor(Math.random()*(b-a+1));
+const NGEN={
+  teen:()=>{const n=rnd(13,19),ty=(n-10)*10,pick=Math.random()<.5?n:ty;return{mc:[n,ty],ans:String(pick),say:`The answer is ${pick}.`}},
+  pct:()=>{const v=Math.random()<.3?(rnd(10,90)+.5):rnd(5,99);return{ans:String(v),say:`About ${v} percent of the workers agree.`}},
+  temp:()=>{const n=rnd(13,19),v=[n,(n-10)*10,rnd(21,45)][rnd(0,2)];return{ans:String(v),say:`The temperature was ${v} degrees Celsius.`}},
+  year:()=>{const v=rnd(1985,2029);return{ans:String(v),say:`He started his business in ${v}.`}},
+  price:()=>{const v=[rnd(12,99),rnd(100,999),rnd(10,99)*10][rnd(0,2)];return{ans:String(v),say:`It costs ${v} riyals.`}},
+  big:()=>{const v=[rnd(1001,9999),rnd(10,99)*1000+rnd(0,1)*rnd(1,9),rnd(100,999)*1000][rnd(0,2)];return{ans:String(v),say:`The company has ${v.toLocaleString("en-US")} customers.`}},
+  dec:()=>{const v=[(rnd(1,99)/100),(rnd(10,99)+rnd(1,9)/10),(rnd(1,9)/100)][rnd(0,2)];const s=String(+v.toFixed(2));return{ans:s,say:`The number is ${s}.`}},
+  frac:()=>{const f=[["1/2","a half"],["1/3","a third"],["1/4","a quarter"],["3/4","three quarters"],["2/3","two thirds"]][rnd(0,4)];return{ans:f[0],say:`About ${f[1]} of the employees work from home.`}}
+};
+let NQ=null,nRight=0,nTot=0,nDone=false;
+const norm=s=>String(s).replace(/[^0-9./]/g,"").replace(/^0+(?=\d)/,"");
+function newN(){
+  let t=$("#nType").value;if(t==="mix")t=Object.keys(NGEN)[rnd(0,7)];
+  NQ=NGEN[t]();nDone=false;$("#nFb").innerHTML="";
+  $("#nArea").innerHTML=NQ.mc?`<div class="pairs">${shuffle(NQ.mc).map(v=>`<button class="opt" data-v="${v}">${v}</button>`).join("")}</div>`:`<div class="nrow"><input id="nIn" inputmode="decimal" placeholder="اكتب الرقم" style="direction:ltr;width:200px"><button class="btn pri" id="nChk">تحقق</button></div>`;
+  const inp=$("#nIn");if(inp){inp.onkeydown=e=>{if(e.key==="Enter")checkN(inp.value)};$("#nChk").onclick=()=>checkN(inp.value)}
+  sayOne(NQ.say,rnd(0,1));
+}
+function checkN(v){
+  if(nDone||!NQ)return;nDone=true;nTot++;
+  const ok=norm(v)===norm(NQ.ans)||(+norm(v)===+norm(NQ.ans)&&!NQ.ans.includes("/"));if(ok)nRight++;
+  $("#nScore").textContent=`${nRight} / ${nTot}`;
+  $("#nFb").innerHTML=`<div style="color:var(${ok?"--ok":"--bad"});font-weight:700">${ok?"صحيح":"خطأ"}</div><div class="big">${esc(NQ.ans)}</div><div class="en" style="color:var(--mute)">${esc(NQ.say)}</div>`;
+  document.querySelectorAll("#nArea .opt").forEach(b=>{if(b.dataset.v===NQ.ans)b.classList.add("right");else if(b.dataset.v===String(v))b.classList.add("wrong")});
+}
+$("#nArea").onclick=e=>{const b=e.target.closest(".opt");if(b)checkN(b.dataset.v)};
+$("#nPlay").onclick=()=>{if(!NQ)newN();else sayOne(NQ.say)};
+$("#nNext").onclick=newN;$("#nType").onchange=newN;
+
+/* ---------- vocab ---------- */
+const VT={u6l:"U6 Business · L&S",u6r:"U6 Business · R&W",u7l:"U7 People · L&S",u7r:"U7 People · Reading"};
+const V=[
+["u6l","project","n","مشروع","Our team has started a project to improve customer service."],
+["u6l","earn","v","يكسب (مالاً)","Staff earn extra money when the shop reaches its sales target."],
+["u6l","profit","n","ربح","The cafe made a profit after reducing its expenses."],
+["u6l","colleague","n","زميل عمل","My colleague suggested a better delivery system."],
+["u6l","spend time","v","يقضي وقتاً","The manager spends time training new employees."],
+["u6l","waste","v","يهدر، يضيّع","Long, unnecessary meetings waste valuable working hours."],
+["u6l","break","n","استراحة","Employees take a fifteen-minute break in the morning."],
+["u6l","survey","n","استبيان، دراسة مسحية","The company conducted a survey about workplace happiness."],
+["u6l","salary","n","راتب","The firm offered her a higher salary."],
+["u6l","employee","n","موظف","Every employee received training in online sales."],
+["u6l","customer","n","عميل، زبون","The shop lost a customer because delivery was late."],
+["u6l","goal","n","هدف","Our main goal is to increase monthly sales."],
+["u6l","stress","n","ضغط، توتر","Financial stress can affect a business owner's decisions."],
+["u6l","careless","adj","مهمل، غير منتبه","A careless mistake on the website cost the shop several orders."],
+["u6l","messy","adj","فوضوي","Customers found the messy online store difficult to use."],
+["u6l","skill","n","مهارة","Communication is an important skill for sales assistants."],
+["u6l","hire","v","يوظّف","The owner plans to hire a website designer."],
+["u6l","strength","n","نقطة قوة","Friendly service is the restaurant's greatest strength."],
+["u6l","weakness","n","نقطة ضعف","Slow delivery is a weakness of the new company."],
+["u6l","advice","n","نصيحة","The owner asked a business adviser for advice."],
+["u6l","solution","n","حل","Offering online payments may be a useful solution."],
+["u6l","result","n","نتيجة","The result of better advertising was an increase in orders."],
+["u6l","find out","phr v","يكتشف، يعرف","The manager wants to find out why customers stopped visiting."],
+["u6l","get by","phr v","يتدبّر أمره بالقليل","The small shop can just get by during the quiet season."],
+["u6l","look at","phr v","يدرس، يفحص","The team will look at the sales figures before deciding."],
+["u6l","run out (of)","phr v","ينفد","The bakery ran out of flour before lunchtime."],
+["u6l","take over","phr v","يتولّى (العمل أو الإدارة)","A new manager will take over the shop next month."],
+["u6l","write down","phr v","يدوّن، يكتب","Please write down the customers' suggestions."],
+["u6r","advertise","v","يُعلن عن","The company advertises its new app online."],
+["u6r","apply","v","يتقدّم (لوظيفة)","Salma plans to apply for a job at the technology company."],
+["u6r","department","n","قسم (في شركة)","The marketing department designed the advertisement."],
+["u6r","employ","v","يوظّف","The factory employs fifty local workers."],
+["u6r","hobby","n","هواية","Designing websites was her hobby before it became a business."],
+["u6r","introduce","v","يطرح لأول مرة","The company introduced a new payment system."],
+["u6r","manager","n","مدير","The manager organized the work schedule."],
+["u6r","neat","adj","مرتّب","The receptionist keeps a neat office."],
+["u6r","occupation","n","مهنة","The survey asked each worker to state their occupation."],
+["u6r","office","n","مكتب","Our company moved to a larger office."],
+["u6r","organize","v","ينظّم","We organize our meetings at the start of each week."],
+["u6r","partner","n","شريك","Her business partner helped her open the cafe."],
+["u6r","product","n","منتج","The team tested the new product before selling it."],
+["u6r","run","v","يدير","He runs a small business with his sister."],
+["u6r","section","n","قسم، جزء","The finance section prepared the annual report."],
+["u6r","set up","phr v","يؤسّس","They set up a delivery business in 2021."],
+["u6r","software","n","برمجيات","The company developed software for small shops."],
+["u6r","business plan","n","خطة عمل","Before opening the shop, they wrote a business plan."],
+["u6r","business contact","n","معارف العمل، جهة اتصال","At the conference, she made a useful business contact."],
+["u6r","expand a business","v","يوسّع العمل التجاري","The owners decided to expand the business into another city."],
+["u7l","achievement","n","إنجاز","Graduating from university was her greatest achievement."],
+["u7l","amazing","adj","مذهل","The engineer developed an amazing new device."],
+["u7l","bored","adj","يشعر بالملل","The students were bored during the repetitive presentation."],
+["u7l","boring","adj","ممل","The lecture became boring when it repeated the same points."],
+["u7l","complicated","adj","معقّد","The inventor designed a complicated machine."],
+["u7l","design","n","تصميم","The chair has a simple but practical design."],
+["u7l","entrepreneur","n","رائد أعمال","The young entrepreneur created a successful technology company."],
+["u7l","excited","adj","متحمّس","The team was excited about presenting its invention."],
+["u7l","exciting","adj","مثير، ممتع","Working with creative people can be an exciting experience."],
+["u7l","fascinated","adj","منبهر، مفتون","The children were fascinated by the robot demonstration."],
+["u7l","fascinating","adj","رائع جداً، آسر","The documentary tells a fascinating story about innovation."],
+["u7l","frustrated","adj","محبَط (شعور)","She felt frustrated when the prototype failed again."],
+["u7l","frustrating","adj","مُحبِط (مسبّب)","It was frustrating to lose the data after hours of work."],
+["u7l","interested","adj","مهتم","He is interested in the history of scientific inventions."],
+["u7l","interesting","adj","مثير للاهتمام","The speaker shared an interesting account of her career."],
+["u7l","invention","n","اختراع","The telephone was a major invention."],
+["u7l","point","n","فكرة، نقطة","She made an important point about the product's safety."],
+["u7l","purpose","n","غرض، هدف","The purpose of the project is to help older people live independently."],
+["u7l","reach","v","يصل إلى، يحقق","The researcher hopes to reach her target by June."],
+["u7l","relaxed","adj","مسترخٍ","He felt relaxed after finishing the presentation."],
+["u7l","relaxing","adj","مريح (مسبّب للاسترخاء)","Listening to soft music is relaxing."],
+["u7l","remarkable","adj","لافت، استثنائي","Her remarkable career inspired many young scientists."],
+["u7l","retire","v","يتقاعد","The professor plans to retire next year."],
+["u7l","simple","adj","بسيط","The device has a simple operating system."],
+["u7l","situation","n","موقف، وضع","The team discussed how to improve the situation."],
+["u7l","success","n","نجاح","The launch of the new product was a success."],
+["u7l","surprised","adj","متفاجئ","We were surprised by the quality of the prototype."],
+["u7l","surprising","adj","مفاجئ","The results were surprising to the research team."],
+["u7l","tired","adj","متعب (شعور)","I felt tired after working late."],
+["u7l","tiring","adj","مُتعب، مرهق (مسبّب)","Preparing for the conference was tiring."],
+["u7l","use","n","استخدام","The invention has many uses in education."],
+["u7l","worried","adj","قلق","The inventor was worried about the cost of production."],
+["u7l","worrying","adj","مقلق","The decline in sales is a worrying development."],
+["u7r","blind","adj","كفيف","The blind athlete trained with a guide."],
+["u7r","brave","adj","شجاع","The brave firefighter entered the burning building."],
+["u7r","calm","adj","هادئ","She stayed calm during the emergency."],
+["u7r","clever","adj","ذكي، بارع","He found a clever way to solve the problem."],
+["u7r","confident","adj","واثق","A confident speaker makes eye contact with the audience."],
+["u7r","difficult","adj","صعب","Learning a new language can be difficult."],
+["u7r","dream","n","حلم","Her dream is to become a doctor."],
+["u7r","friendly","adj","ودود","Our new neighbour is friendly and helpful."],
+["u7r","incredible","adj","لا يُصدَّق","The rescue team did an incredible job."],
+["u7r","inspire","v","يُلهم","Her story inspires young people to help others."],
+["u7r","intelligent","adj","ذكي","The intelligent student asked thoughtful questions."],
+["u7r","kind","adj","لطيف، طيّب","It was kind of him to help the elderly man."],
+["u7r","lazy","adj","كسول","He is not lazy; he simply needs a short rest."],
+["u7r","look after","phr v","يعتني بـ","Older siblings sometimes look after younger children."],
+["u7r","operation","n","عملية جراحية","The patient had an operation on her knee."],
+["u7r","patient","adj","صبور","Good teachers are patient with learners."],
+["u7r","protest","v","يحتجّ","The students protested against the unfair decision."],
+["u7r","reliable","adj","يُعتمد عليه","A reliable friend keeps promises."],
+["u7r","respect","v","يحترم","We should respect people who have different opinions."],
+["u7r","sensible","adj","عاقل، حكيم","Wearing a helmet is a sensible safety measure."],
+["u7r","shy","adj","خجول","The shy child spoke quietly to the visitors."],
+["u7r","stupid","adj","غبي، أحمق","It was a stupid mistake to ignore the warning."],
+["u7r","talent","n","موهبة","She has a talent for music."],
+["u7r","talented","adj","موهوب","The talented singer writes her own songs."],
+["u7r","tournament","n","بطولة","Our school team reached the final of the tournament."],
+["u7r","train","v","يتدرّب","The athletes train every morning."]
+];
+let vTag="all";
+$("#vtags").innerHTML=[["all","الكل"],...Object.entries(VT)].map(([k,l])=>`<button class="tag ${k==="all"?"on":""}" data-t="${k}">${l}</button>`).join("");
+$("#vtags").onclick=e=>{const b=e.target.closest(".tag");if(!b)return;vTag=b.dataset.t;document.querySelectorAll("#vtags .tag").forEach(x=>x.classList.toggle("on",x===b));renderV()};
+function renderV(){
+  const q=$("#vq").value.trim().toLowerCase(),hide=$("#vhide").checked,unk=$("#vunk").checked;
+  const list=V.filter(w=>(vTag==="all"||w[0]===vTag)&&(!q||w[1].includes(q)||w[3].includes(q))&&(!unk||!ST.known[w[1]]));
+  $("#vcount").textContent=`${list.length} كلمة · محفوظة ${Object.keys(ST.known).length} / ${V.length}`;
+  $("#vgrid").innerHTML=list.map(w=>`<div class="vc ${ST.known[w[1]]?"known":""}"><div class="w">${w[1]} <small>${w[2]}</small></div><div class="ar ${hide?"hide":""}">${w[3]}</div><div class="eg en">${w[4]}</div><div class="row"><button data-s="${w[1]}">🔊 الكلمة</button><button data-e="${esc(w[4])}">🔊 المثال</button><button data-k="${w[1]}">${ST.known[w[1]]?"✓ محفوظة":"احفظ"}</button></div></div>`).join("");
+}
+$("#vgrid").onclick=e=>{
+  const ar=e.target.closest(".ar.hide");if(ar){ar.classList.remove("hide");return}
+  const b=e.target.closest("button");if(!b)return;
+  if(b.dataset.s)sayOne(b.dataset.s);else if(b.dataset.e)sayOne(b.dataset.e,1);
+  else if(b.dataset.k){const k=b.dataset.k;if(ST.known[k])delete ST.known[k];else ST.known[k]=1;save();renderV();renderProg()}
+};
+["vq","vhide","vunk"].forEach(id=>$("#"+id).addEventListener("input",renderV));
+
+/* ---------- quiz bank ---------- */
+const QT={v6:"مفردات U6",g6:"قواعد U6",v7:"مفردات U7",g7:"قواعد U7"};
+const QB=[];const Q=(c,q,o,a,w="")=>QB.push({c,q,o,a,w});
+/* U6 vocab L&S */
+Q("v6","Our team started a ___ to improve customer service.",["project","write down","advice","take over"],0);
+Q("v6","Staff ___ extra money when the shop reaches its sales target.",["profit","project","waste","earn"],3,"earn = يكسب مالاً مقابل العمل");
+Q("v6","The cafe made a ___ after reducing its expenses.",["profit","goal","run out (of)","project"],0);
+Q("v6","My ___ suggested a better delivery system.",["weakness","messy","colleague","look at"],2);
+Q("v6","The manager ___ training new employees.",["spends time","solution","takes over","finds out"],0);
+Q("v6","Long, unnecessary meetings ___ valuable working hours.",["profit","take over","stress","waste"],3);
+Q("v6","Employees take a fifteen-minute ___ in the morning.",["get by","break","run out (of)","colleague"],1);
+Q("v6","The company conducted a ___ about workplace happiness.",["colleague","survey","advice","earn"],1);
+Q("v6","The firm offered her a higher ___.",["salary","write down","break","hire"],0);
+Q("v6","Every ___ received training in online sales.",["employee","survey","solution","messy"],0);
+Q("v6","The shop lost a ___ because delivery was late.",["find out","customer","profit","strength"],1);
+Q("v6","Our main ___ is to increase monthly sales.",["break","employee","look at","goal"],3);
+Q("v6","Financial ___ can affect a business owner's decisions.",["solution","break","stress","spend time"],2);
+Q("v6","A ___ mistake on the website cost the shop several orders.",["project","careless","result","customer"],1);
+Q("v6","Customers found the ___ online store difficult to use.",["strength","messy","employee","stress"],1);
+Q("v6","Communication is an important ___ for sales assistants.",["careless","waste","earn","skill"],3);
+Q("v6","The owner plans to ___ a website designer.",["survey","profit","take over","hire"],3);
+Q("v6","Friendly service is the restaurant's greatest ___.",["take over","hire","profit","strength"],3);
+Q("v6","Slow delivery is a ___ of the new company.",["careless","write down","weakness","get by"],2);
+Q("v6","The owner asked a business adviser for ___.",["advice","look at","messy","skill"],0);
+Q("v6","Offering online payments may be a useful ___.",["solution","colleague","strength","salary"],0);
+Q("v6","The ___ of better advertising was an increase in orders.",["hire","result","messy","customer"],1);
+Q("v6","The manager wants to ___ why customers stopped visiting.",["advice","skill","salary","find out"],3);
+Q("v6","The small shop can just ___ during the quiet season.",["skill","look at","spend time","get by"],3,"get by = يتدبّر أمره بالقليل");
+Q("v6","The team will ___ the sales figures before deciding.",["look at","solution","take over","messy"],0);
+Q("v6","The bakery ___ flour before lunchtime.",["advised","ran out of","stressed","found out"],1);
+Q("v6","A new manager will ___ the shop next month.",["run out (of)","skill","take over","get by"],2);
+Q("v6","Please ___ the customers' suggestions.",["write down","earn","advice","messy"],0);
+/* U6 vocab R&W */
+Q("v6","The company will ___ its new service on social media.",["advertise","organize","employ","apply"],0);
+Q("v6","After graduating, she decided to ___ for a position at the bank.",["introduce","apply","employ","run"],1);
+Q("v6","The research ___ interviewed 200 shoppers.",["department","result","office","hobby"],0);
+Q("v6","The company hopes to ___ five more designers this year.",["organize","advertise","employ","apply"],2);
+Q("v6","Making handmade bags began as a ___, not a job.",["hobby","manager","result","department"],0);
+Q("v6","Next month the firm will ___ a new phone model.",["organize","introduce","apply","run"],1);
+Q("v6","Visitors noticed how ___ the reception area was.",["remote","neat","expensive","annual"],1);
+Q("v6","On the application form, write your current ___.",["hobby","customer","occupation","result"],2);
+Q("v6","Please ___ the client files by date.",["apply","organize","employ","advertise"],1);
+Q("v6","Maha and her business ___ share the company's profits.",["customer","partner","manager","employee"],1);
+Q("v6","The factory's most popular ___ is a reusable bottle.",["office","product","advice","department"],1);
+Q("v6","She hopes to ___ her own design company one day.",["apply","run","introduce","advertise"],1);
+Q("v6","The customer-service ___ deals with complaints.",["partner","section","product","goal"],1);
+Q("v6","Two graduates decided to ___ a business together.",["apply to","work out","set up","result in"],2);
+Q("v6","The engineers installed new ___ on all office computers.",["product","office","software","advice"],2);
+Q("v6","Investors asked to see a detailed ___ before providing funds.",["business partner","business plan","business contact","business customer"],1);
+Q("v6","At the trade fair, he made an important ___.",["business plan","business goal","business contact","business product"],2);
+Q("v6","To serve more customers, the owners decided to ___.",["expand the business","organize an employee","apply for a business","advertise an office"],0);
+/* U6 grammar comparisons */
+Q("g6","Our branch is ___ than the one near the airport.",["busy","busier","busiest","more busy"],1,"busy → busier: الياء تتحول إلى i.");
+Q("g6","The firm received ___ complaints after improving delivery.",["less","little","fewer","fewest"],2,"complaints معدود وجمع، إذن fewer.");
+Q("g6","This is ___ profitable store in the whole chain.",["more","most","the most","the more"],2,"التفضيل يحتاج the.");
+Q("g6","The new accountant is ___ experienced as her supervisor.",["so","as","more","most"],1,"المساواة: as + صفة + as.");
+Q("g6","The staff now spend ___ time in unnecessary meetings.",["fewer","fewest","less","many"],2,"time غير معدود، إذن less.");
+Q("g6","Our online shop is not ___ popular as our physical shop.",["than","most","as","more"],2,"not as ... as");
+Q("g6","The new company has ___ employees than its main competitor.",["less","little","fewer","fewest"],2,"employees معدود، إذن fewer.");
+Q("g6","Last quarter was ___ period for the restaurant.",["bad","worse","the worst","the worse"],2,"bad → worse → the worst");
+Q("g6","The manager is ___ about staff wellbeing than before.",["concerned","more concerned","most concerned","concerneder"],1,"صفة طويلة: more.");
+Q("g6","Of the four proposals, this is ___ expensive.",["less","the least","least than","the less"],1,"مقارنة بين الأربعة كلها: the least.");
+Q("g6","Our customers are ___ now that delivery is faster.",["happyer","happiest","happier","more happyer"],2,"happy → happier");
+Q("g6","The warehouse is ___ than the shop on King Street.",["big","biggest","biger","bigger"],3,"CVC: مضاعفة g.");
+Q("g6","The new design is ___ than the old one.",["good","best","better","the better"],2,"good → better");
+Q("g6","The company made ___ profit this year than last year.",["fewer","more","many","most"],1,"profit هنا كمية غير معدودة.");
+Q("g6","The sales team handled ___ orders of all the departments.",["most","the most","more than","much"],1,"تفضيل كمية: the most.");
+Q("g6","Our new prices are ___ those of our competitor.",["as low as","as lower as","so lower than","the lowest than"],0,"المساواة مع الصفة المجردة.");
+Q("g6","The new website is ___ to navigate than the previous one.",["easy","easiest","more easier","easier"],3,"لا نقول more easier.");
+Q("g6","This branch received ___ customer enquiries this week.",["the fewest","the least","less","little"],0,"enquiries معدود: the fewest.");
+Q("g6","Our profits were ___ in December than in November.",["low","lower","lowest","the lowest"],1);
+Q("g6","The cafe is ___ popular restaurant in the neighbourhood.",["more","the more","the most","most than"],2);
+Q("g6","We made ___ mistakes after training the new staff.",["less","fewer","least","little"],1,"mistakes معدود.");
+Q("g6","This business plan is ___ practical than the first one.",["the most","more","most","many"],1);
+/* U6 grammar present/past */
+Q("g6","The company usually ___ its weekly sales figures on Mondays.",["reviews","reviewed","review","is review"],0,"usually = روتين، و it يأخذ s.");
+Q("g6","Our director ___ three international offices.",["manage","manages","managing","managed"],1);
+Q("g6","How often ___ the marketing team meet?",["is","does","did","do"],1,"team مفرد هنا، إذن does + فعل مجرد.");
+Q("g6","The factory ___ not produce furniture; it makes electronics.",["do","does","did","is"],1);
+Q("g6","There ___ two new employees in our office today.",["were","are","is","was"],1);
+Q("g6","In 2020, the founders ___ their first online store.",["opened","opening","opens","open"],0,"سنة محددة في الماضي.");
+Q("g6","Last year, the company ___ rapidly after receiving funding.",["growed","grow","grew","grows"],2,"grow → grew (شاذ).");
+Q("g6","___ the company launch its app last April?",["Does","Do","Did","Was"],2);
+Q("g6","The manager did not ___ the proposal yesterday.",["approve","approved","approving","approves"],0,"بعد did not يأتي فعل مجرد.");
+Q("g6","The two partners ___ at the meeting last Thursday.",["was","are","were","is"],2);
+Q("g6","In 2019, the company ___ a new branch, but it now ___ five branches.",["opened / ran","opens / ran","opened / runs","open / runs"],2,"ماضٍ محدد ثم حقيقة حالية.");
+Q("g6","Choose the correctly punctuated sentence.",["When, sales increased the company hired more staff.","When sales increased, the company hired more staff.","When sales increased the company, hired more staff.","When sales increased the company hired, more staff."],1,"الفاصلة تأتي بعد جملة When عندما تكون في البداية.");
+Q("g6","Which sentence correctly asks about a completed past event?",["When does the company started?","When did the company start?","When did the company started?","When the company did start?"],1);
+/* U7 vocab */
+Q("v7","The documentary was so ___ that several students continued discussing it afterwards.",["fascinated","fascinating","fascinate"],1,"الشيء المسبب: ‎-ing‎");
+Q("v7","After the third unsuccessful attempt, the inventor felt increasingly ___.",["frustrating","frustrated","frustrate"],1,"شعور الشخص: ‎-ed‎");
+Q("v7","The machine looks impressive, but its operating system is too ___ for most users.",["complicated","complicating","complication"],0);
+Q("v7","Her ___ achievement was developing a low-cost water filter.",["remarkable","remarkably","remark"],0,"قبل الاسم نحتاج صفة.");
+Q("v7","I was ___ to learn that the device had been invented by a teenager.",["surprising","surprised","surprise"],1);
+Q("v7","The long and repetitive procedure was extremely ___.",["tired","tiring","tire"],1);
+Q("v7","The children were ___ by the way the robot responded to questions.",["fascinating","fascinated","fascinate"],1);
+Q("v7","The main ___ of the project is to make learning accessible to everyone.",["point","purpose","success"],1);
+Q("v7","The company hopes to ___ a wider international market next year.",["reach","retire","use"],0);
+Q("v7","The entrepreneur's first product was not a commercial ___.",["successful","success","succeed"],1,"بعد a commercial نحتاج اسماً.");
+Q("v7","Which sentence is correct?",["I am boring in scientific discoveries.","Scientific discoveries are interested.","I am interested in scientific discoveries."],2);
+Q("v7","The unexpected increase in production costs is a ___ development.",["worried","worrying","worry"],1);
+Q("v7","After a short break, the team returned to work feeling calm and ___.",["relaxing","relaxed","relax"],1);
+Q("v7","A person who establishes and manages a business is an ___.",["invention","entrepreneur","achievement"],1);
+Q("v7","Which word means 'to stop working permanently, usually because of age'?",["reach","retire","design"],1);
+Q("v7","Although the audience was large, Maya felt ___ and spoke clearly.",["confident","lazy","blind"],0);
+Q("v7","A person who can be trusted to do what they promise is ___.",["shy","reliable","stupid"],1);
+Q("v7","The paramedic remained ___ while helping the injured driver.",["calm","difficult","lazy"],0);
+Q("v7","A natural ability to do something well is a ___.",["tournament","talent","protest"],1);
+Q("v7","The volunteers ___ the elderly residents while their families were away.",["looked after","struck","protested"],0);
+Q("v7","A person who is nervous when meeting strangers may be ___.",["sensible","shy","incredible"],1);
+Q("v7","The athlete will ___ every day before the international competition.",["train","respect","inspire"],0);
+Q("v7","The team won the regional ___ after six matches.",["operation","tournament","dream"],1);
+Q("v7","The story of the young rescuer may ___ others to help their communities.",["inspire","strike","look after"],0);
+Q("v7","It was ___ to cross the road without checking for traffic.",["patient","stupid","friendly"],1);
+Q("v7","The doctors performed an ___ to repair the athlete's injured knee.",["operation","protest","tournament"],0);
+Q("v7","It can be ___ to stay positive when you face repeated problems.",["difficult","kind","brave"],0);
+Q("v7","The firefighter was ___ enough to enter the dangerous building.",["shy","brave","lazy"],1);
+Q("v7","A ___ decision is one that is practical and well considered.",["sensible","friendly","blind"],0);
+Q("v7","We should ___ people who work hard to support others.",["protest","respect","train"],1);
+Q("v7","The new student was ___ and soon made many friends.",["friendly","patient","stupid"],0);
+Q("v7","It was ___ of you to help the visitor find the correct building.",["kind","lazy","difficult"],0);
+Q("v7","The class decided to ___ against the proposed change.",["respect","protest","inspire"],1);
+Q("v7","A ___ learner asks questions and understands new ideas quickly.",["shy","intelligent","lazy"],1);
+Q("v7","Good coaches are ___ because improvement takes time.",["patient","stupid","blind"],0);
+Q("v7","She is a very ___ musician.",["talent","talented","talenting"],1,"قبل الاسم صفة: talented.");
+/* U7 grammar */
+Q("g7","The students were ___ by the inventor's presentation. (interest)",["interesting","interested","interest"],1);
+Q("g7","The presentation was so ___ that nobody checked their phones. (interest)",["interesting","interested","interests"],0);
+Q("g7","At 8 p.m. yesterday, I ___ my presentation.",["prepared","was preparing","am preparing"],1,"وقت محدد في الماضي وحدث مستمر.");
+Q("g7","They ___ when the manager arrived.",["weren't working","didn't working","wasn't work"],0);
+Q("g7","___ she ___ the new software at that time?",["Did / using","Was / using","Were / use"],1);
+Q("g7","While the technician ___ the machine, the lights went out.",["repaired","was repairing","were repairing"],1);
+Q("g7","I ___ the designer while I ___ in London.",["was meeting / studied","met / was studying","meet / was studying"],1,"الحدث القصير بسيط، والطويل مستمر.");
+Q("g7","When the alarm ___, the students ___ an examination.",["rang / were taking","was ringing / took","rang / was taking"],0);
+Q("g7","While the researchers ___ the results, one of them ___ an error.",["discussed / was noticing","were discussing / noticed","was discussing / noticed"],1);
+Q("g7","The phone rang while he ___ a lecture.",["gave","was giving","were giving"],1);
+Q("g7","Correct the error: They was designing a new product.",["They were designing a new product.","They was design a new product.","They designing a new product."],0);
+Q("g7","Correct the error: I was read when the doorbell rang.",["I was reading when the doorbell rang.","I read when the doorbell was ringing.","I were reading when the doorbell rang."],0);
+Q("g7","Combine using while: The inventor tested the device. His assistant took notes.",["While the inventor was testing the device, his assistant was taking notes.","While the inventor tests the device his assistant took notes.","The inventor was test the device while his assistant took notes."],0,"حدثان مستمران في نفس الوقت.");
+Q("g7","The students discussed the results ___ the examination.",["of","in","at"],0);
+Q("g7","I would like a glass ___ water, please.",["of","with","for"],0);
+Q("g7","Correct the mistake: She is the director the hospital.",["She is the director of the hospital.","She is the hospital of the director.","She is director the of hospital."],0,"لا تعكس الترتيب.");
+Q("g7","Put the words in order: definition / the / of / word / a",["the definition of a word","a definition of the word of","the word of a definition"],0);
+Q("g7","Students ___ switch off their phones during the examination.",["have to","doesn't have to"],0);
+Q("g7","You ___ be rich to become a good role model.",["must not","do not have to"],1,"ليس ضرورياً، وليس ممنوعاً.");
+Q("g7","Drivers ___ stop when the traffic light is red.",["must","should not"],0);
+Q("g7","You ___ speak rudely to people. It is unacceptable.",["must not","do not have to"],0,"ممنوع: must not.");
+Q("g7","I ___ finish this assignment yesterday, so I stayed up late.",["must","had to"],1,"للماضي نستخدم had to وليس must.");
+Q("g7","You look tired. You ___ get some rest.",["should","must not"],0,"نصيحة: should.");
+Q("g7","___ Maria have to attend the meeting tomorrow?",["Do","Does"],1);
+Q("g7","He ___ work on Friday; it is his day off.",["doesn't have to","mustn't"],0);
+Q("g7","It is important ___ other people's opinions.",["respect","to respect","respecting"],1);
+Q("g7","A good role model ___ be honest and reliable.",["should","should to","has"],0);
+
+let qCat="all",QZ=null;
+$("#qtags").innerHTML=[["all","الكل"],...Object.entries(QT)].map(([k,l])=>`<button class="tag ${k==="all"?"on":""}" data-t="${k}">${l} (${k==="all"?QB.length:QB.filter(x=>x.c===k).length})</button>`).join("");
+$("#qtags").onclick=e=>{const b=e.target.closest(".tag");if(!b)return;qCat=b.dataset.t;document.querySelectorAll("#qtags .tag").forEach(x=>x.classList.toggle("on",x===b))};
+$("#qstart").onclick=()=>{const pool=shuffle(QB.filter(x=>qCat==="all"||x.c===qCat)).slice(0,+$("#qn").value);QZ={list:pool,i:0,sc:0,wrong:[],picked:false};renderQ()};
+function renderQ(){
+  const z=QZ,el=$("#qz");
+  if(z.i>=z.list.length){
+    const pct=Math.round(z.sc/z.list.length*100);ST.quiz[qCat]=Math.max(ST.quiz[qCat]||0,pct);save();renderProg();
+    el.innerHTML=`<div class="qz"><div class="result"><b>${z.sc}</b> / ${z.list.length} &nbsp; (${pct}%)</div>${z.wrong.length?`<h3>راجع هذه الأسئلة</h3>${z.wrong.map(w=>`<div class="card" style="margin:8px 0;background:var(--bg)"><div class="en">${w.q}</div><div class="en" style="color:var(--ok);font-weight:700">✓ ${w.o[w.a]}</div>${w.w?`<small>${w.w}</small>`:""}</div>`).join("")}`:"<p>ولا خطأ واحد!</p>"}<button class="btn pri" id="qagain">كويز جديد</button></div>`;
+    $("#qagain").onclick=()=>$("#qstart").click();return;
+  }
+  const x=z.list[z.i];z.picked=false;
+  el.innerHTML=`<div class="qz"><div class="qmeta"><span>${QT[x.c]}</span><span>${z.i+1} / ${z.list.length} · الدرجة ${z.sc}</span></div><div class="qbar"><i style="width:${z.i/z.list.length*100}%"></i></div><div class="qq en">${x.q}</div><div class="opts">${x.o.map((o,j)=>`<button class="opt en" data-j="${j}"><b>${"ABCD"[j]}.</b> ${o}</button>`).join("")}</div><div class="fb"></div><div class="actions" style="margin-top:12px"><button class="btn pri" id="qnext" hidden>التالي</button></div></div>`;
+  el.querySelector(".opts").onclick=e=>{
+    const b=e.target.closest(".opt");if(!b||z.picked)return;z.picked=true;const j=+b.dataset.j,ok=j===x.a;
+    if(ok)z.sc++;else z.wrong.push(x);
+    el.querySelectorAll(".opt").forEach((o,k)=>{o.disabled=true;if(k===x.a)o.classList.add("right");else if(k===j)o.classList.add("wrong")});
+    el.querySelector(".fb").innerHTML=`<b style="color:var(${ok?"--ok":"--bad"})">${ok?"صحيح":"خطأ"}</b>${x.w?" · "+x.w:""}`;
+    const n=$("#qnext");n.hidden=false;n.focus();n.onclick=()=>{z.i++;renderQ()};
+  };
+}
+
+/* ---------- progress ---------- */
+function renderProg(){
+  const rows=[...RECS.map(r=>[r.title,(ST.best[r.id]||0)*10,ST.best[r.id]!=null?ST.best[r.id]+"/10":"—"]),["المفردات المحفوظة",Object.keys(ST.known).length/V.length*100,Object.keys(ST.known).length+""],...Object.entries(QT).map(([k,l])=>["كويز "+l,ST.quiz[k]||0,ST.quiz[k]!=null?ST.quiz[k]+"%":"—"])];
+  const m=ST.mocks||[];if(m.length)rows.push(["آخر اختبار تجريبي",m[m.length-1]*10,m[m.length-1]+"/10"]);
+  $("#prog").innerHTML=rows.map(r=>`<div class="prow"><span class="${/[a-z]/i.test(r[0][0])?"en":""}">${r[0]}</span><div class="pbar"><i style="width:${r[1]}%"></i></div><b class="en">${r[2]}</b></div>`).join("");
+}
+$("#resetAll").onclick=()=>{ST={best:{},known:{},quiz:{}};save();renderProg();renderPick();renderV()};
+
+/* ---------- router ---------- */
+const VIEWS=["home","listen","numbers","vocab","quiz","grammar","mock"];
+let labMounted=false;
+function route(){
+  const h=location.hash.slice(1),v=VIEWS.includes(h)?h:"home";
+  cleanup();cleanup=()=>{};hush();
+  VIEWS.forEach(x=>$("#v-"+x).hidden=x!==v);
+  document.querySelectorAll("#nav a").forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+v));
+  if(v==="listen"){mountTest($("#lab"),cur,"lab")}
+  if(v==="mock"){$("#mockArea").innerHTML='<p class="lead">اضغط "اختبار جديد عشوائي" عندما تكون جاهزاً. اقرأ الأسئلة العشرة أولاً ثم شغّل التسجيل.</p>'}
+  if(v==="numbers"&&!NQ){$("#nArea").innerHTML='<p class="lead" style="margin:0">اضغط "سؤال جديد" للبدء.</p>'}
+  window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",route);
+renderPick();renderV();renderProg();route();
+}
+</script>
+</body>
+</html>
